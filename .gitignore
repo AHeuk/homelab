@@ -1,0 +1,43 @@
+# ===== Secrets: never upload these =====
+# Real environment files hold passwords and API keys.
+# Only the *.example templates are committed.
+.env
+*.env
+!*.env.example
+!.env.example
+
+# Keys and certificates
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+id_rsa*
+id_ed25519*
+*.ovpn
+*.conf.local
+secrets/
+**/secrets/
+
+# Tailscale / WireGuard auth material
+tailscale*.key
+wg*.conf
+
+# ===== App data: lives on the server, not in Git =====
+data/
+appdata/
+config/
+*.db
+*.sqlite
+*.sqlite3
+backups/
+*.tar.zst
+*.vma*
+
+# ===== Logs and OS junk =====
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
